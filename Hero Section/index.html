@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+    <link rel="stylesheet" href="Styles/hero.css">
+</head>
+
+<body>
+    <div class="hero-container">
+        <div class="row row-1 border-bottom">
+            <div class="brand-name flex-center border-right">
+                <div class="header">
+                    <h1 class="heading">open day</h1>
+                </div>
+            </div>
+
+            <div class="brand-contact flex-center">
+                <div class="contact-container">
+                    <p class="para">Sunday</p>
+                    <p class="para">16:00</p>
+                    <p class="para">31 Antonelli Street</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="row row-2 border-bottom">
+            <div class="hero-copy border-right">
+                <div class="i-row i-row-1">
+                    <div class="col projects">
+                        <div class="projects-list">
+                            <p>WeatherIO</p>
+                            <p>CalciFy</p>
+                            <p>Furnicom</p>
+                            <p>Royal Hotel</p>
+                            <p>Parallax</p>
+                        </div>
+
+                        <div class="h-stripe"><span>303_hr</span></div>
+                    </div>
+
+                    <div class="col circle-text flex-center">
+                        <div class="text">
+                            <svg viewBox="0 0 100 100" width="200" height="200">
+                                <defs>
+                                    <path id="circle" d="M 50, 50
+                                    m -37, 0
+                                    a 37,37 0 1,1 74,0
+                                    a 37,37 0 1,1 -74,0" />
+                                </defs>
+                                <text font-size="14">
+                                    <textPath xlink:href="#circle" startOffset="0%">
+                                        sunday sunday sunday sunday sunday sunday lol
+                                    </textPath>
+                                </text>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="i-row i-row-2">
+                    <div class="col lets-talk flex-center">
+                        <p class="para">Let's talk about <span>mixing</span></p>
+                    </div>
+
+                    <div class="col stripe">
+                        <div class="line"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-img">
+                <div class="img-container border-right">
+                    <div class="box"></div>
+                    <div>
+                        <img src="Assets/airpods landing page.JPG" alt="img" class="image">
+                    </div>
+                </div>
+
+                <div class="empty-rows">
+                    <div class="white-space border-bottom"></div>
+                    <div class="white-space"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="marquee">
+        <span>
+            &nbsp; discuss your ideas &nbsp; / &nbsp; unexpected time &nbsp;
+            &nbsp; spational experiences &nbsp; / &nbsp; best specialities &nbsp;
+            &nbsp; impulse &nbsp; / &nbsp; independent online store &nbsp;
+            &nbsp; you can't download tha experience &nbsp;
+        </span>
+    </div>
+</body>
+<!-- GSAP -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<!-- GSAP SCROLLTRIGGER -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.7/ScrollTrigger.min.js"></script>
+<!-- LENIS -->
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.3.1/dist/lenis.min.js"></script>
+
+<script>
+    gsap.to(".row-1, .row-2", 1, {
+        top: 0,
+        ease: "power4.out",
+        delay: 1,
+        stagger: {
+            amount: .5,
+        },
+    });
+
+    gsap.to(".brand-name", 1, {
+        left: "0%",
+        ease: "power4.out",
+        delay: 2.5
+    });
+
+    gsap.to(".brand-name .header .heading", 1, {
+        top: "0px",
+        ease: "power2.out",
+        delay: 1
+    });
+
+    gsap.from(".lets-talk p", .1, {
+        opacity: 0,
+        ease: "power4.out",
+        delay: 2
+    });
+
+    gsap.from(".text", 2, {
+        scale: 0,
+        ease: "power4.out",
+        delay: 2
+    });
+
+    gsap.from(".text", 20, {
+        rotation: 360,
+        ease: Linear.easeNone,
+        repeat: -1
+    });
+
+    gsap.to(".box", .1, {
+        top: "100%",
+        ease: "power4.out",
+        delay: 2
+    });
+
+    gsap.from(".h-stripe", .1, {
+        top: "500%",
+        ease: "power4.out",
+        delay: 4
+    });
+
+    gsap.from(".line", .1, {
+        scaleX: 0,
+        ease: "power4.out",
+        delay: 3.5
+    });
+
+    gsap.from(".marquee", .1, {
+        bottom: "-10em",
+        ease: "power4.out",
+        delay: 3
+    });
+
+    gsap.to(".heading, .para", 1, {
+        left: 0,
+        ease: "power4.out",
+        delay: 2,
+        stagger: {
+            amount: .5,
+        },
+    });
+</script>
+
+</html>

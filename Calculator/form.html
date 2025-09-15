@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Converter | CalciFy</title>
+
+    <!-- Remixicon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css"
+        integrity="sha512-kJlvECunwXftkPwyvHbclArO8wszgBGisiLeuDFwNM8ws+wKIw0sv1os3ClWZOcrEB2eRXULYUsm8OVRGJKwGA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- Boostrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="Styles/form.css">
+    <link rel="stylesheet" href="Styles/nav.css">
+
+    <!-- Goggle Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="transition">
+        <!--================================== NAV =======================================-->
+        <div class="wrapper">
+            <header>
+                <nav class="py-5 px-3">
+                    <div class="container">
+                        <div class="row px-3">
+                            <div class="col-6 d-flex justify-content-start align-items-center">
+                                <a href="index.html" class="logo">CalciFy</a>
+                                <img src="Capture-removebg-preview.png" alt="" class="logo-icon">
+                            </div>
+
+                            <div class="col-6 d-flex justify-content-end align-items-center">
+                                <button id="toggleMode" class="github-button">
+                                    <a href="https://github.com/bashaar11" target="_blank">
+                                        <i class="ri-github-line"></i>
+                                        Gitub
+                                    </a>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </nav>
+            </header>
+        </div>
+
+        <!--================================== Main =======================================-->
+        <main class="container">
+            <div class="container d-flex justify-content-center align-items-center mt-5"
+                style="height: 100% !important;">
+                <div class="row mt-5">
+                    <div class="col-12 d-flex content">
+                        <div class="left-side col-6 col-md-12">
+                            <h4>Form Converter</h4>
+                            <div class="header-revealer"></div>
+                            <div id="lcmInputs" class="input-container-box">
+                                <div id="formTypeDropdown" class="form-select mt-3 ui-wrapper3">
+                                    <input checked id="Improper" name="formtype" type="radio" value="improper">
+                                    <input id="Mixed" name="formtype" type="radio" value="mixed">
+                                    <input id="MixedProper" name="formtype" type="radio" value="mixedProper">
+
+                                    <input class="dropdown-checkbox" name="dropdown3" id="dropdown3" type="checkbox">
+                                    <label class="dropdown-container3" for="dropdown3"></label>
+
+                                    <div class="input-wrapper3">
+                                        <div class="textfield">
+                                            <span class="operationName3" id="formTypeSelectedLabel"></span>
+                                        </div>
+                                    </div>
+
+                                    <div class="select-wrapper3">
+                                        <ul>
+                                            <li class="Improper"><label for="Improper"><span>→</span>Improper to
+                                                    Proper</label></li>
+                                            <li class="Mixed"><label for="Mixed"><span>↔</span>Mixed to Improper</label>
+                                            </li>
+                                            <li class="MixedProper"><label for="MixedProper"><span>⇄</span>Mixed to
+                                                    Proper</label>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+
+                                <div id="formInputs" class="input-container-box mt-3 ms-0">
+                                    <div class="row mb-3">
+                                        <div class="col">
+                                            <input type="number" id="formNumerator"
+                                                class="form-control calc-input" placeholder="Numerator">
+                                            </div>
+                                        <div class="col">
+                                            <input type="number" id="formDenominator"
+                                                class="form-control calc-input" placeholder="Denominator">
+                                            </div>
+                                    </div>
+                                    <div class="row mb-3" id="formSideInput" style="display: none;">
+                                        <div class="col-12"><input type="number" id="formSideNumber"
+                                                class="form-control calc-input"
+                                                placeholder="Side Number (For Mixed Fractions)">
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="buttons-div">
+                                    <button class="btn mt-2 btn-success btn-success-3"
+                                        onclick="convertForm()">Convert</button>
+                                </div>
+
+                                <div id="formResult" class="mt-3"></div>
+
+                            </div>
+                        </div>
+
+                        <div id="lcmResult col-6 col-md-12" class="ms-5 lcmResult">
+                            <div class="result-box">
+                            </div>
+                            <button class="btn btn-success btn-lg-calc" onclick="calculateLCM()">Calculate</button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </main>
+    </div>
+
+</body>
+<script src="script.js"></script>
+<!-- Barba -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/barba.js/1.0.0/barba.min.js"
+    integrity="sha512-7b1FfB2MGnB65aK6jrbS8k3REB+8bEE8UfP/TEwacejD0g02nLLI1VL4IPcKyiLk2lf7HJWaUYEUWc65aqaXQg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<!-- GSAP -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"
+    integrity="sha512-NcZdtrT77bJr4STcmsGAESr06BYGE8woZdSdEgqnpyqac7sugNO+Tr4bGwGF3MsnEkGKhU2KL2xh6Ec+BqsaHA=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+</html>

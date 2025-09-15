@@ -1,0 +1,156 @@
+*,
+body {
+    transition: transform 0.2s cubic-bezier(0.25, 1, 0.5, 1);
+    font-family: "Poppins";
+    background-color: #000;
+    color: #fff !important;
+}
+
+a {
+    text-decoration: none;
+    background: none;
+}
+
+h4 {
+    display: flex;
+    font-size: 25px;
+    transition: all 0.2s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.content {
+    scale: 1.2;
+}
+
+.btn-success {
+    transform-origin: left;
+    transform: scale(.8);
+}
+
+.left-side {
+    background-color: #000;
+}
+
+
+.lcmResult {
+    padding: 20px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: baseline;
+    width: 200px;
+    height: 260px;
+    /* border-radius: 7px; */
+    background-color: #fff;
+    color: #000;
+    font-size: 18px;
+}
+
+.result-box {
+    padding: 15px 15px;
+    width: 260px;
+    height: 160px;
+    border-radius: 7px;
+    background-color: #000;
+    color: #FFF;
+}
+
+.semicolon {
+    width: 40px;
+    height: 40px;
+    font-size: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #000;
+}
+
+.result {
+    min-width: 170px;
+    max-width: fit-content;
+    height: 40px;
+    border: 3px solid rgb(100, 100, 100);
+    border-radius: 10px;
+    padding: 5px 12px;
+}
+
+
+
+
+/* Input */
+.input-container-box {
+    background-color: #000;
+}
+
+.animated-input {
+    height: 100%;
+    /* change the width here if you want */
+    width: 170px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column-reverse;
+    /* explanation: Reverse make the label appear visually above the input, when in the HTML it is below so that the "+" selector can work  */
+    gap: 10px;
+    position: relative;
+    background-color: #000;
+}
+
+.animated-input {
+    transition: max-height 0.3s ease, opacity 0.3s ease;
+}
+
+/* This selects the input inside "animated-input*/
+.animated-input>input {
+    width: 100%;
+    height: 40px;
+    border-radius: 10px;
+    font-weight: 900px;
+    background-color: transparent !important;
+    color: rgb(99, 99, 99);
+    border: 3px solid rgb(100, 100, 100);
+    font-size: 15px;
+    font-family: "Poppins";
+    padding-left: 10px;
+    transition: all 0.3s ease;
+    z-index: 5;
+}
+
+/* If you give the input a class, this would be equal to: 
+.input:focus */
+.animated-input>input:focus {
+    color: rgb(197, 197, 197);
+    outline: none;
+    border: 2px solid rgb(255, 255, 255);
+    box-shadow:
+        0px 0px 10px rgba(255, 255, 255, 0.145),
+        0px 0px 5px rgba(255, 255, 255, 0.145) inset;
+}
+
+/* This would be equal to: .input:focus+.label */
+.animated-input>input:focus+label {
+    color: rgb(197, 197, 197);
+    text-shadow: 0px 0px 10px rgba(255, 255, 255, 0.145);
+}
+
+/* This would be equal to: .input::placeholder */
+.animated-input>input::placeholder {
+    font-family: "Poppins";
+    color: rgb(85, 85, 85);
+    transition: all 0.5s ease;
+}
+
+/* This would be equal to: .input:focus::placeholder */
+.animated-input>input:focus::placeholder {
+    color: rgb(150, 150, 150);
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+/* Firefox */
+input[type=number] {
+    -moz-appearance: textfield;
+}

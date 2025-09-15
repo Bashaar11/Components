@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CalciFy</title>
+
+    <!-- Remixicon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css"
+        integrity="sha512-kJlvECunwXftkPwyvHbclArO8wszgBGisiLeuDFwNM8ws+wKIw0sv1os3ClWZOcrEB2eRXULYUsm8OVRGJKwGA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- Boostrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="Styles/style.css">
+    <link rel="stylesheet" href="Styles/nav.css">
+
+    <!-- Goggle Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!--================================== NAV =======================================-->
+    <div class="transition">
+        <div class="wrapper">
+            <header>
+                <nav class="py-5 px-3">
+                    <div class="container">
+                        <div class="row px-3">
+                            <div class="col-6 d-flex justify-content-start align-items-center">
+                                <a href="index.html" class="logo">CalciFy</a>
+                                <img src="Capture-removebg-preview.png" alt="" class="logo-icon">
+                            </div>
+
+                            <div class="col-6 d-flex justify-content-end align-items-center">
+                                <button id="toggleMode" class="github-button">
+                                    <a href="https://github.com/bashaar11" target="_blank">
+                                        <i class="ri-github-line"></i>
+                                        Gitub
+                                    </a>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </nav>
+            </header>
+        </div>
+
+        <!--================================== Main =======================================-->
+        <main>
+
+            <div class="container">
+                <div class="row px-3">
+                    <div
+                        class="col-lg-4 col-md-6 col-sm-12 mt-5 d-flex flex-column justify-content-between align-items-start">
+                        <span href="lcm.html" class="title">LCM Calculator</span>
+                        <span class="subtitle mt-3">LCM (Least Common Multiple) is the smallest number that is divisible
+                            by
+                            two or more given numbers.
+                        </span>
+                        <a href="lcm.html" class="link mt-3">
+                            Calculate
+                            <i class="ri-arrow-right-s-line"></i>
+                        </a>
+
+                    </div>
+                    <div
+                        class="col-lg-4 col-md-6 col-sm-12 mt-5 d-flex flex-column justify-content-between align-items-start">
+                        <span href="lcm.html" class="title">Fraction Simplification</span>
+                        <span class="subtitle ">Fraction simplification means reducing a fraction to its simplest
+                            form.
+                        </span>
+                        <a href="simplification.html" class="link mt-3">
+                            Calculate
+                            <i class="ri-arrow-right-s-line"></i>
+                        </a>
+                    </div>
+                    <div
+                        class="col-lg-4 col-md-6 col-sm-12 mt-5 d-flex flex-column justify-content-between align-items-start">
+                        <span href="lcm.html" class="title">Ratio</span>
+                        <span class="subtitle ">Ratio compares two quantities to show their relative sizes.</span>
+                        <a href="ratio.html" class="link mt-3">
+                            Calculate
+                            <i class="ri-arrow-right-s-line"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="row mt-5 px-3">
+                    <div
+                        class="col-lg-4 col-md-6 col-sm-12 mt-5 d-flex flex-column justify-content-between align-items-start">
+                        <span href="lcm.html" class="title">Finding Value(Proportion)</span>
+                        <span class="subtitle">Proportion shows that two ratios are equal.</span>
+                        <a href="proportion.html" class="link mt-3">
+                            Calculate
+                            <i class="ri-arrow-right-s-line"></i>
+                        </a>
+                    </div>
+                    <div
+                        class="col-lg-4 col-md-6 col-sm-12 mt-5 d-flex flex-column justify-content-between align-items-start">
+                        <span href="lcm.html" class="title">Converting Form</span>
+                        <span class="subtitle mt-3">Converting value means changing a number or expression from one form
+                            to
+                            another.</span>
+                        <a href="form.html" class="link mt-3">
+                            Calculate
+                            <i class="ri-arrow-right-s-line"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </main>
+    </div>
+
+</body>
+
+<script src="script.js"></script>
+<!-- Dark Mode -->
+<script>
+    document.getElementById("toggleMode").addEventListener("click", function () {
+        document.body.classList.toggle("dark");
+        this.textContent = document.body.classList.contains("dark") ? "Light Mode" : "Dark Mode";
+    });
+</script>
+
+</html>
